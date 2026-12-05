@@ -14,3 +14,10 @@ PRODUCT_DEFAULT_DEV_CERTIFICATE := $(HOME)/.android-certs/releasekey
 # Propiedades personalizadas
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.build.display.id=LineageOS-24-Blazer-Custom
+
+# OmniJaws, LMOFreeform y Launcher3QuickStep (reemplaza a Trebuchet)
+PRODUCT_PACKAGES += \
+    OmniJaws \
+    LMOFreeform \
+    Launcher3QuickStep
+
