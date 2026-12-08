@@ -1,5 +1,5 @@
 # MindTheGapps
-WITH_GMS ?= false
+WITH_GMS := true
 ifeq ($(WITH_GMS),true)
     $(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
 endif
